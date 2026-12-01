@@ -281,7 +281,7 @@ namespace CoreLib.Submodule.Entity
             supportsCoreLib.bindToRootWorkbench = workbenchDefinition.bindToRootWorkbench;
 
             var address = new DataBlockAddress(itemGuid);
-            var authorBlock = API.DataBlocks.CreateRuntimeInstance<EntityAuthoringDataBlock>(CoreLibMod.modInfo.ModId, address);
+            var authorBlock = API.DataBlocks.CreateRuntimeInstance<EntityAuthoringDataBlock>(CoreLibMod.modInfo.ModId, address, overloadExisting: false);
             authorBlock.prefab = newEntityPrefab;
             authorBlock.name = workbenchDefinition.itemID.Replace(":", "_");
             
